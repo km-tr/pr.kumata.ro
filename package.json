@@ -23,7 +23,7 @@
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^2.70.4",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
-		"@unocss/extractor-svelte": "^66.13.0",
+		"@unocss/extractor-svelte": "^66.13.1",
 		"@unocss/reset": "^66.13.0",
 		"@vueuse/core": "^15.1.0",
 		"eslint": "^9.14.0",
