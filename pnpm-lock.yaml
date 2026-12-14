@@ -36,7 +36,7 @@ importers:
         specifier: ^66.14.0
         version: 66.14.0
       '@unocss/reset':
-        specifier: ^66.13.1
+        specifier: ^66.14.0
         version: 66.14.0
       '@vueuse/core':
         specifier: ^15.1.0
