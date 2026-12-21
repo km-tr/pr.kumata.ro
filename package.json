@@ -37,7 +37,7 @@
 		"svelte-check": "^4.7.8",
 		"svelte-meta-tags": "^5.0.3",
 		"typescript": "^6.0.3",
-		"typescript-svelte-plugin": "^0.3.54",
+		"typescript-svelte-plugin": "^0.3.56",
 		"ufo": "^1.6.4",
 		"unocss": "^66.13.0",
 		"unplugin-icons": "^24.0.0",
